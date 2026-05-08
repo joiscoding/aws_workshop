@@ -1,0 +1,4 @@
+# Local preview app (not part of workshop source)
+preview/
+
+.DS_Store
