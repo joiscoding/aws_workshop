@@ -32,7 +32,7 @@ In AI Driven Development, code review is even more critical because AI-generated
 
 - **Bugbot**, Automated PR review with learned rules
 - **Agent Review**, In-editor "Review > Find Issues" for diff analysis
-- **Multi-model comparison**, Run review across Sonnet and Opus
+- **Multi-model comparison**, Run review across multiple models
 - **Security Reviewer** (Enterprise), Always-on security analysis
 - **.cursorignore**, Exclude sensitive files from AI access
 - **Privacy Mode**, Prevent code from being sent to training

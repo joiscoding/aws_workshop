@@ -20,7 +20,7 @@ Cost optimization is the #1 concern for enterprise teams adopting AI driven deve
 ## Understanding token costs
 
 Every interaction with AI models consumes tokens (roughly 4 characters per token). Cost depends on:
-- **Model choice**, Opus costs ~15x more than Haiku per token
+- **Model choice**, Claude Opus costs significantly more per token than Claude Sonnet or Composer
 - **Context size**, Larger prompts = more input tokens
 - **Output length**, Longer responses = more output tokens
 - **Frequency**, How often you invoke the agent
@@ -31,11 +31,12 @@ Every interaction with AI models consumes tokens (roughly 4 characters per token
 
 | Task | Model | Cost impact |
 |------|-------|-------------|
-| Architecture decisions | Opus | High cost, but worth it for quality |
-| General implementation | Sonnet | 5x cheaper than Opus |
-| Simple edits, formatting | Haiku | 15x cheaper than Opus |
-| Code review | Sonnet | Good balance of quality and cost |
-| Documentation generation | Sonnet | Sufficient quality for content |
+| Architecture decisions | Claude Opus | High cost, but worth it for deep reasoning |
+| General implementation | Composer | Cursor's own model; cost-efficient default for most coding versus Claude Opus |
+| Fast iteration, simple edits | Composer | Cursor's own model, fast and cost-efficient |
+| Alternate-provider perspective | GPT | Useful for multi-model review and diversity |
+| Code review | GPT | Structured findings; alternate perspective for review |
+| Documentation generation | Gemini | Concise docs work well; often cost-efficient |
 
 ### 2. Context management
 

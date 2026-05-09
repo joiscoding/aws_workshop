@@ -18,7 +18,7 @@ In AI Driven Development, the specification is not just documentation, it's the 
 
 ## Why specs matter more in AIDD
 
-When a human developer reads a vague requirement, they fill in gaps with experience and judgment. When an AI reads a vague requirement, it guesses, and guesses compound across an entire project.
+When a human developer reads a vague requirement, they fill in gaps with experience and judgment. When an AI reads a vague requirement, it guesses, and those guesses are often called hallucinations: confident-sounding but incorrect assumptions that compound across an entire project.
 
 The quality of your specification directly determines:
 - Architecture quality (does the AI design the right system?)

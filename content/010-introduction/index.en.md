@@ -26,17 +26,17 @@ Software development is undergoing a fundamental shift. AI is no longer a tool t
 
 ## The AI Driven Development Lifecycle
 
-This workshop follows seven stages that mirror a real project lifecycle:
+This workshop follows seven stages that mirror a real project lifecycle, with Cursor capabilities mapped to each stage:
 
-| Stage | What happens | Key shift from traditional |
-|-------|-------------|--------------------------|
-| **DEFINE** | Requirements and specification | AI accelerates requirement gathering; specs become "prompts for the project" |
-| **DESIGN** | Architecture and planning | AI driven planning outperforms zero-shot coding by 2x |
-| **BUILD** | Implementation and coding | AI generates, human verifies; spectrum from full agent to AI-augmented manual |
-| **VERIFY** | Testing and debugging | Verification is the highest-leverage practice in AIDD |
-| **REVIEW** | Code review and security | Multi-agent and multi-model review catches more issues |
-| **SHIP** | Deployment and operations | Event-driven automations extend AI beyond coding |
-| **COMMUNICATE** | Documentation and GTM | Code is the source of truth for all content generation |
+| Stage | What happens | Cursor features |
+|-------|-------------|-----------------|
+| **DEFINE** | Requirements and specification | Agent Mode, Plan Mode, MCP (Jira/Notion/Slack), Web Search, Voice Input |
+| **DESIGN** | Architecture and planning | Plan Mode, Ask Mode, Codebase Intelligence, Canvas, Browser Development Tool |
+| **BUILD** | Implementation and coding | Agent Mode, Tab Autocomplete, Multi-Agent, Cloud Agents, Checkpoints, Cursor CLI |
+| **VERIFY** | Testing and debugging | Debug Mode, Terminal Integration, /test Skill |
+| **REVIEW** | Code review and security | Bugbot, Cursor PR Review, Cursor Review, Multi-model comparison, Security Reviewer |
+| **SHIP** | Deployment and operations | Deploy plugin, Automations, Cloud Agents, Cursor Review |
+| **COMMUNICATE** | Documentation and GTM | Slack/Linear/GitHub integrations, Cloud Agent Artifacts, Canvas |
 
 Each stage starts with a presentation introducing the AIDD concepts, followed by a hands-on lab where you practice them in Cursor.
 

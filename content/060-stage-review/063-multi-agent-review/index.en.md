@@ -5,7 +5,7 @@ weight: 63
 
 ## Context
 
-The multi-agent collaboration pattern applied to code review: different models catch different issues. Running the same review across Sonnet and Opus (or other model combinations) provides diverse perspectives that a single model might miss.
+The multi-agent collaboration pattern applied to code review: different models catch different issues. Running the same review across multiple agents — for example GPT, Opus, and Composer — provides diverse perspectives that a single model might miss.
 
 ## Actors
 
@@ -20,17 +20,17 @@ The multi-agent collaboration pattern applied to code review: different models c
 ## Why multi-model review works
 
 Different models have different strengths:
-- **Opus**, Better at deep reasoning, catches logical flaws and architectural issues
-- **Sonnet**, Faster, good at pattern matching, catches common anti-patterns
-- **Different providers**, Each has different training biases and blind spots
+- **GPT**, Strong general-purpose reasoning, broad coding knowledge, and reliable structured output
+- **Opus**, Deep reasoning, catches logical flaws and architectural issues
+- **Composer**, Fast iteration, strong at pattern matching, catches common anti-patterns
 
-Running the same review prompt across two models is like getting two independent reviewers.
+Running the same review prompt across these models is like getting multiple independent reviewers, each with different training biases and blind spots.
 
 ## How to do multi-model review in Cursor
 
 ### Step 1: Review with Model A
 
-Select Sonnet, then prompt:
+Select Composer, then prompt:
 
 ::::code{showCopyAction=true}
 ```
@@ -46,7 +46,7 @@ Rate each finding: Critical/High/Medium/Low
 
 ### Step 2: Switch to Model B and review again
 
-Switch to Opus (or another model), open a fresh chat, and run the same prompt.
+Switch to GPT (or another model like Opus), open a fresh chat, and run the same prompt.
 
 ### Step 3: Compare findings
 
