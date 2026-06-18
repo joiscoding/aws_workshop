@@ -140,48 +140,23 @@ function pageShell({ title, navHtml, bodyHtml, prev, next }) {
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#f7f7f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#14120b" media="(prefers-color-scheme: dark)" />
 <title>${escapeHtml(title)} — AIDD with Cursor</title>
-<style>
-  :root { --bg:#f7f7f4; --fg:#26251e; --accent:#f54e00; --card:#f2f1ed; --border:#e1e0db; }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--fg); background:var(--bg); }
-  .layout { display:flex; min-height:100vh; }
-  aside { width:300px; flex:0 0 300px; background:var(--card); border-right:1px solid var(--border); padding:20px 14px; overflow-y:auto; height:100vh; position:sticky; top:0; }
-  aside .brand { font-weight:700; font-size:15px; margin:4px 8px 16px; line-height:1.3; }
-  aside .brand .accent { color:var(--accent); }
-  ul { list-style:none; padding-left:0; margin:0; }
-  aside ul ul { padding-left:12px; }
-  .nav-link { display:block; padding:5px 8px; border-radius:6px; color:var(--fg); text-decoration:none; font-size:13.5px; opacity:0.85; }
-  .nav-link:hover { background:var(--border); opacity:1; }
-  .nav-link.active { background:var(--accent); color:#fff; opacity:1; }
-  .nav-link.disabled { opacity:0.5; cursor:default; }
-  .nav-link.depth-0 { font-weight:600; opacity:1; margin-top:6px; }
-  main { flex:1; padding:36px 48px; max-width:920px; }
-  main h1, main h2, main h3 { line-height:1.25; }
-  main h1 { font-size:30px; border-bottom:2px solid var(--border); padding-bottom:10px; }
-  main h2 { font-size:23px; margin-top:32px; }
-  main h3 { font-size:18px; margin-top:24px; }
-  main p, main li { line-height:1.65; font-size:15.5px; }
-  a { color:var(--accent); }
-  code { background:var(--card); padding:2px 5px; border-radius:4px; font-size:13.5px; }
-  pre { position:relative; background:#1b1913; color:#edecec; padding:16px; border-radius:8px; overflow:auto; }
-  pre code { background:transparent; color:inherit; padding:0; }
-  pre .copy-btn { position:absolute; top:8px; right:8px; background:#2b2923; color:#edecec; border:1px solid #3a3830; border-radius:5px; font-size:12px; padding:3px 8px; cursor:pointer; }
-  pre .copy-btn:hover { background:var(--accent); border-color:var(--accent); }
-  table { border-collapse:collapse; width:100%; margin:18px 0; }
-  th, td { border:1px solid var(--border); padding:8px 12px; text-align:left; font-size:14.5px; }
-  th { background:var(--card); }
-  blockquote { border-left:4px solid var(--accent); margin:16px 0; padding:4px 16px; background:var(--card); }
-  .ws-alert { border-left:4px solid var(--accent); background:#fdeee6; padding:12px 16px; border-radius:6px; margin:18px 0; font-size:15px; }
-  ul li input[type=checkbox] { margin-right:8px; }
-  .pager { display:flex; justify-content:space-between; margin-top:48px; padding-top:20px; border-top:1px solid var(--border); gap:12px; }
-  .pager a { text-decoration:none; font-weight:600; }
-</style>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="/static/css/cursor-theme.css" />
 </head>
 <body>
+<header class="site-header">
+  <a class="logo" href="/">
+    <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="m410.344 159.545-146.38-84.5111c-4.7-2.7145-10.5-2.7145-15.2 0l-146.373 84.5111c-3.9515 2.282-6.391 6.501-6.391 11.071v170.418c0 4.569 2.4395 8.789 6.391 11.07l146.379 84.512c4.701 2.714 10.501 2.714 15.201 0l146.38-84.512c3.951-2.281 6.391-6.501 6.391-11.07v-170.418c0-4.57-2.44-8.789-6.391-11.071zm-9.195 17.902-141.308 244.751c-.955 1.65-3.477.976-3.477-.934v-160.261c0-3.203-1.711-6.164-4.487-7.772l-138.786-80.127c-1.65-.956-.976-3.478.934-3.478h282.616c4.013 0 6.522 4.35 4.515 7.828h-.007z" fill="currentColor"/></svg>
+    <span class="logo-text">AI-Driven Development <span>with Cursor</span></span>
+  </a>
+  <span class="badge">Workshop</span>
+</header>
 <div class="layout">
   <aside>
-    <div class="brand">AI-Driven Development<br/><span class="accent">with Cursor</span></div>
+    <div class="sidebar-label">Contents</div>
     ${navHtml}
   </aside>
   <main>
