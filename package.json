@@ -1,0 +1,16 @@
+{
+  "name": "aidd-cursor-workshop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local dev tooling for the AI-Driven Development with Cursor workshop content (AWS Workshop Studio).",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/preview.mjs",
+    "preview": "node scripts/preview.mjs",
+    "lint": "node scripts/lint-content.mjs"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^12.0.2"
+  }
+}
