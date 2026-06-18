@@ -44,6 +44,18 @@ Based on established best practices from **Andrew Ng**, **Anthropic**, and **Ope
     └── 100-summary/                  <-- Summary and next steps
 ```
 
+## Local preview (Cursor theme)
+
+Run the local preview server to browse workshop content with Cursor branding:
+
+```bash
+cd preview
+npm install
+npm start
+```
+
+Then open `http://localhost:4173`.
+
 ## How to create content
 
 Under the `content` folder, each folder requires at least one `index.en.md` file with frontmatter:

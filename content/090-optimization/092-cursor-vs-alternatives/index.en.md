@@ -1,8 +1,7 @@
 ---
-
-## title: "Cursor vs. Alternatives"
+title: "Cursor vs. Alternatives"
 weight: 92
-
+---
 ## Context
 
 Developers and enterprise teams evaluating AI coding tools need to understand what differentiates Cursor from alternatives. This is an honest comparison focused on capabilities, not marketing.

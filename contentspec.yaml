@@ -5,6 +5,31 @@ localeCodes:
   - en-US
 
 params:
-  hello: world
-  foo:
-    - bar
+  author: Cursor
+  description: AI Driven Development with Cursor workshop
+  brandName: Cursor
+  logo: static/cursor-logo.svg
+  customCss: static/css/cursor-theme.css
+
+theme:
+  name: cursor
+  colors:
+    background: "#f7f7f4"
+    foreground: "#26251e"
+    accent: "#f54e00"
+    card: "#f2f1ed"
+  darkColors:
+    background: "#14120b"
+    foreground: "#edecec"
+    accent: "#f54e00"
+    card: "#1b1913"
+  assets:
+    logo: static/cursor-logo.svg
+    favicon: static/cursor-logo.svg
+    customCss: static/css/cursor-theme.css
+
+additionalLinks:
+  - title: Cursor
+    link: https://cursor.com
+  - title: Cursor Docs
+    link: https://cursor.com/docs
