@@ -44,6 +44,18 @@ Based on established best practices from **Andrew Ng**, **Anthropic**, and **Ope
     └── 100-summary/                  <-- Summary and next steps
 ```
 
+## Local preview
+
+To preview the workshop with an Apple-inspired theme locally:
+
+```bash
+cd site
+npm install
+npm start
+```
+
+Then open [http://localhost:3000](http://localhost:3000).
+
 ## How to create content
 
 Under the `content` folder, each folder requires at least one `index.en.md` file with frontmatter:

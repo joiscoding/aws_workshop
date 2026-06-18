@@ -1,7 +1,7 @@
 ---
-
-## title: "Cursor vs. Alternatives"
+title: "Cursor vs. Alternatives"
 weight: 92
+---
 
 ## Context
 
