@@ -1,0 +1,15 @@
+{
+  "name": "aidd-workshop-preview",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local preview for the AIDD workshop with Cursor branding",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "gray-matter": "^4.0.3",
+    "marked": "^15.0.7"
+  }
+}

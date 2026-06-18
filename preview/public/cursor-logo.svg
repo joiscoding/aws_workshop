@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Cursor">
+  <rect width="64" height="64" rx="16" fill="#14120b"/>
+  <path fill="#f54e00" d="M18 16h12l16 32H34L18 16Z"/>
+  <path fill="#edecec" d="M34 16h12L30 48H18l16-32Z" opacity="0.92"/>
+</svg>

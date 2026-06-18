@@ -1,0 +1,46 @@
+:root {
+  --cursor-bg: #f7f7f4;
+  --cursor-fg: #26251e;
+  --cursor-accent: #f54e00;
+  --cursor-card: #f2f1ed;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --cursor-bg: #14120b;
+    --cursor-fg: #edecec;
+    --cursor-card: #1b1913;
+  }
+}
+
+body {
+  background: var(--cursor-bg) !important;
+  color: var(--cursor-fg) !important;
+}
+
+a,
+a:visited {
+  color: var(--cursor-accent) !important;
+}
+
+header,
+.navbar,
+.sidebar,
+.nav-panel,
+.left-nav {
+  background: var(--cursor-card) !important;
+  border-color: rgba(38, 37, 30, 0.12) !important;
+}
+
+button,
+.btn-primary,
+.button-primary {
+  background: var(--cursor-accent) !important;
+  border-color: var(--cursor-accent) !important;
+}
+
+.alert,
+.callout,
+.admonition {
+  border-left-color: var(--cursor-accent) !important;
+}
