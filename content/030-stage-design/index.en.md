@@ -3,6 +3,8 @@ title: "Stage 2: DESIGN. Architecture & Planning"
 weight: 30
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Agentic planning dramatically outperforms zero-shot coding. Before writing a single line of code, use AI to explore the problem space, evaluate trade-offs, and create a detailed implementation plan. This is Anthropic's "Explore → Plan" phase, the critical step between knowing what to build and building it.

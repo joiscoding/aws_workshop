@@ -3,6 +3,8 @@ title: "Introduction"
 weight: 10
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Software development is undergoing a fundamental shift. AI is no longer a tool that assists developers, it is becoming the primary creator of code, while humans take on the roles of architects, verifiers, and decision-makers. This is **AI Driven Development (AIDD)**.

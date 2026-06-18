@@ -3,6 +3,8 @@ title: "Stage 6: SHIP. Deployment & Operations"
 weight: 70
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 From reviewed code to production. In AI Driven Development, deployment is accelerated through AI-generated infrastructure code, deployment plugins, and event-driven automations that extend AI beyond the coding phase into operations.

@@ -3,6 +3,8 @@ title: "Explore-Plan Pattern"
 weight: 31
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Anthropic's recommended workflow begins with exploration and planning before any implementation. Cursor's Plan Mode is purpose-built for this pattern, it lets the agent think, analyze, and design without making any code changes.

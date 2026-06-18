@@ -3,6 +3,8 @@ title: "Summary & Next Steps"
 weight: 100
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 You have completed the full AI Driven Development lifecycle, from requirements to launch communication, using Cursor as your AIDD platform.

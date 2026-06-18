@@ -3,6 +3,8 @@ title: "Requirements with AI"
 weight: 22
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Using Cursor's agent to accelerate requirement gathering, from scattered notes and ideas to structured, AI-consumable specifications.

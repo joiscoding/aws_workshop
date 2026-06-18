@@ -3,6 +3,8 @@ title: "Multi-Agent Development"
 weight: 43
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 The multi-agent collaboration pattern applied in practice. Cursor supports running multiple agents in parallel, each working on independent tasks in isolated environments. This dramatically accelerates development when you have multiple independent work items.

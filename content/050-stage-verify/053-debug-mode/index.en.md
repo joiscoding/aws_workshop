@@ -3,6 +3,8 @@ title: "Debug Mode"
 weight: 53
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 When things break, Debug Mode helps you find root causes using AI driven hypothesis generation and runtime instrumentation, rather than manually adding console.log statements.

@@ -3,6 +3,8 @@ title: "Customization: Rules, Skills, Hooks"
 weight: 45
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Making AI follow your team's standards automatically, without repeating instructions every session. Rules, Skills, and Hooks are Cursor's customization layer that turns one-off instructions into persistent team behavior.

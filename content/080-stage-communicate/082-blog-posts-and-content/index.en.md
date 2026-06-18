@@ -3,6 +3,8 @@ title: "Blog Posts and Content"
 weight: 82
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Technical blog posts communicate your work to a broader audience. AI can draft these from code context, ensuring technical accuracy while saving hours of writing time.

@@ -3,6 +3,8 @@ title: "Lab 6: Deploy"
 weight: 73
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 In this lab, you will deploy the Task Management API to AWS and set up a basic automation for post-deployment documentation updates.

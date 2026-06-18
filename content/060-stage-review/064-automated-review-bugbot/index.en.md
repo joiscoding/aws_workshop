@@ -3,6 +3,8 @@ title: "Automated Review: Bugbot"
 weight: 64
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Bugbot is Cursor's automated PR review agent. It runs on every pull request, detects issues, and can even auto-fix them. This brings AI review into your CI pipeline, every PR gets reviewed whether or not a human is available.

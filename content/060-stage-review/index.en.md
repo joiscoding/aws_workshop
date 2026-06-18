@@ -3,6 +3,8 @@ title: "Stage 5: REVIEW. Code Review & Security"
 weight: 60
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 In AI Driven Development, code review is even more critical because AI-generated code can contain subtle issues that look correct on the surface. The Writer/Reviewer pattern, implementing in one session and reviewing in a fresh session, provides the fresh perspective needed to catch what the implementer missed.
