@@ -3,6 +3,8 @@ title: "Testing with AI"
 weight: 52
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Using Cursor's agent to generate comprehensive test suites, create reusable test Skills, and set up continuous verification workflows.

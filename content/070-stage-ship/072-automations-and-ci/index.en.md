@@ -3,6 +3,8 @@ title: "Automations and CI"
 weight: 72
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Cursor Automations are always-on agents triggered by events, extending AI beyond interactive coding into operational workflows. They can respond to PR merges, Slack messages, PagerDuty alerts, and scheduled triggers.

@@ -3,6 +3,8 @@ title: "The Shift from Traditional Development"
 weight: 11
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Traditional software development treats AI as a tool, like a smarter autocomplete or a code suggestion engine. AI Driven Development is fundamentally different: AI becomes the primary creator, and the human becomes the architect who defines what to build and verifies the output.

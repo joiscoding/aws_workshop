@@ -3,6 +3,8 @@ title: "Stage 1: DEFINE. Requirements & Specification"
 weight: 20
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 In AI Driven Development, the bottleneck is no longer writing code, it's deciding **what** to build. Clear specifications produce dramatically better AI output. The PRD becomes the "prompt for the entire project," and investing time in specification pays back 10x during implementation.

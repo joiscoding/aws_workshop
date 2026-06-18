@@ -3,6 +3,8 @@ title: "Specification-Driven Development"
 weight: 21
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 In AI Driven Development, the specification is not just documentation, it's the primary input that determines the quality of everything downstream. A well-written PRD produces better architecture, better code, and better tests from AI.

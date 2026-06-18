@@ -3,6 +3,8 @@ title: "Lab 5: Review and Harden"
 weight: 65
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 In this lab, you will review your Task Management API code using the Writer/Reviewer pattern, perform a security review, and use multi-model review to catch issues that a single pass might miss.

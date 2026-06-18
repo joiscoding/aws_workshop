@@ -3,6 +3,8 @@ title: "Lab 3: Build the Project"
 weight: 46
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 In this lab, you will implement the Task Management API from your Lab 2 architecture plan. You'll use Agent Mode for major implementation, Tab autocomplete for manual refinements, and configure Rules and Skills for your project.

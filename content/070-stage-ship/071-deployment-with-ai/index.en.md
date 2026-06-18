@@ -3,6 +3,8 @@ title: "Deployment with AI"
 weight: 71
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 AI driven deployment means the agent can generate infrastructure code, estimate costs, and execute deployment, all from natural language instructions.

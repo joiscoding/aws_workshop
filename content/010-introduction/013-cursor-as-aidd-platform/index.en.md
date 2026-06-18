@@ -3,6 +3,8 @@ title: "Cursor as an AIDD Platform"
 weight: 13
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Cursor is an AI-native code editor built for the AI Driven Development workflow. Unlike tools that bolt AI onto existing editors, Cursor is designed from the ground up for the agent-human collaboration model.

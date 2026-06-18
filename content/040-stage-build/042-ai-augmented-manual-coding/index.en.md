@@ -3,6 +3,8 @@ title: "AI-Augmented Manual Coding"
 weight: 42
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 AI Driven Development isn't just about prompting agents. When you're typing code manually, Cursor's Tab autocomplete predicts your next edit in real-time, making even manual coding significantly faster. This is the "pair programmer" experience where AI anticipates your intent.

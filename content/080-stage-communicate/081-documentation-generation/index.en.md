@@ -3,6 +3,8 @@ title: "Documentation Generation"
 weight: 81
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Documentation generated from code is always accurate. Instead of writing docs separately (and hoping they stay in sync), generate them directly from the implementation.

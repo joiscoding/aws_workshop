@@ -3,6 +3,8 @@ title: "Presentations with AI"
 weight: 83
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Presentations communicate work to non-technical stakeholders, team meetings, and external audiences. AI can generate slide structure, content, and speaker notes from your code and documentation context.

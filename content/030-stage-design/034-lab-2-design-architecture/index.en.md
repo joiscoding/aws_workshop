@@ -3,6 +3,8 @@ title: "Lab 2: Design Architecture"
 weight: 34
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 In this lab, you will take the PRD from Lab 1 and use Cursor's Plan Mode to design the architecture for the Task Management API. The output becomes the implementation plan for Lab 3.

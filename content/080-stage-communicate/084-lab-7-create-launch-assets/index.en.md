@@ -3,6 +3,8 @@ title: "Lab 7: Create Launch Assets"
 weight: 84
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 In this final lab, you will generate a complete launch package for the Task Management API, all derived from the code and documentation you built in Labs 1-6. This demonstrates the full AIDD lifecycle: from requirements to launch communication.

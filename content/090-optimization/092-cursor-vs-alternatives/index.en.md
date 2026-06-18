@@ -1,3 +1,5 @@
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ---
 
 ## title: "Cursor vs. Alternatives"
@@ -114,5 +116,3 @@ Not just coding, Cursor covers:
 | Enterprise team with compliance | Cursor (governance features)         |
 | Choosing per-task model         | Cursor (model neutrality)            |
 | Long-running autonomous tasks   | Both support Cloud/Background Agents |
-
-

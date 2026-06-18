@@ -3,6 +3,8 @@ title: "Stage 7: COMMUNICATE. Documentation & GTM"
 weight: 80
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 The feature is live, now communicate its value. In AI Driven Development, the code itself is the source of truth for all communication materials. Documentation, blog posts, and presentations can be generated directly from the implementation, ensuring accuracy and saving hours of manual writing.

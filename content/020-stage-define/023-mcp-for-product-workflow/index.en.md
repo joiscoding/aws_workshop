@@ -3,6 +3,8 @@ title: "MCP for Product Workflow"
 weight: 23
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Model Context Protocol (MCP) connects Cursor to external tools, allowing the agent to interact with your product workflow directly, creating Jira tickets, updating Notion docs, or posting to Slack without leaving the editor.

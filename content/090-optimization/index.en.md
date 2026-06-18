@@ -3,6 +3,8 @@ title: "Optimization & Differentiation"
 weight: 90
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 As teams adopt AI Driven Development, two questions consistently arise: "How do we manage cost?" and "Why Cursor over alternatives?" This section addresses both with practical guidance.

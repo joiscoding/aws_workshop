@@ -3,6 +3,8 @@ title: "Agentic Implementation"
 weight: 41
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 In Agent Mode, the AI autonomously searches your codebase, edits files, runs terminal commands, and iterates until the task is complete. Your role is to provide clear instructions and verify the output.

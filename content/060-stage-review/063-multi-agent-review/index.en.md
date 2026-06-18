@@ -3,6 +3,8 @@ title: "Multi-Agent Review"
 weight: 63
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 The multi-agent collaboration pattern applied to code review: different models catch different issues. Running the same review across multiple agents — for example GPT, Opus, and Composer — provides diverse perspectives that a single model might miss.

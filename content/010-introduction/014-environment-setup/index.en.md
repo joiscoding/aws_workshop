@@ -3,6 +3,8 @@ title: "Environment Setup"
 weight: 14
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Your workshop environment is pre-configured with Cursor connected to foundation models. This page walks you through verifying everything works.

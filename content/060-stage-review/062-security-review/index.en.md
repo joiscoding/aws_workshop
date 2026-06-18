@@ -3,6 +3,8 @@ title: "Security Review"
 weight: 62
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 AI-generated code can introduce security vulnerabilities that are syntactically correct but semantically dangerous. A security-focused review pass catches issues that functional testing misses.

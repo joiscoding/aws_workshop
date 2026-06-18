@@ -3,6 +3,8 @@ title: "Lab 4: Test and Debug"
 weight: 54
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 In this lab, you will add comprehensive tests to your Lab 3 code, then introduce and fix bugs using Debug Mode. This demonstrates the verification-first approach that makes AIDD reliable.

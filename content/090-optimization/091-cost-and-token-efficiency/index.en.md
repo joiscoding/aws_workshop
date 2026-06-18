@@ -3,6 +3,8 @@ title: "Cost and Token Efficiency"
 weight: 91
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Cost optimization is the #1 concern for enterprise teams adopting AI driven development (35% of customer inquiries). Understanding token economics and management strategies is essential for sustainable AIDD adoption.

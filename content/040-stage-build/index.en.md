@@ -3,6 +3,8 @@ title: "Stage 3: BUILD. Implementation & Coding"
 weight: 40
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 This is where code gets written. In AI Driven Development, you work across a spectrum, from full agent autonomy (the AI implements entire features) to AI-augmented manual coding (you type, AI assists with predictions). The key shift: the AI generates, you verify. Your role is architect and quality gate, not typist.

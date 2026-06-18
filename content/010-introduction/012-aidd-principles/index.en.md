@@ -3,6 +3,8 @@ title: "AIDD Principles"
 weight: 12
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 AI Driven Development is grounded in established best practices from industry leaders. These principles will guide every stage of this workshop.

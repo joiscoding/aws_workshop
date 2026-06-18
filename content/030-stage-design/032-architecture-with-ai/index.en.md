@@ -3,6 +3,8 @@ title: "Architecture with AI"
 weight: 32
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 Using the agent to design system architecture, prompting with your PRD, getting component breakdowns, evaluating trade-offs, and creating implementation plans module by module.

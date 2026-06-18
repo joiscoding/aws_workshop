@@ -3,6 +3,8 @@ title: "Lab 1: Create Specification"
 weight: 24
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 In this lab, you will use Cursor to create a complete Product Requirements Document and user stories for a Task Management API. The output of this lab becomes the input for Lab 2 (Architecture Design).

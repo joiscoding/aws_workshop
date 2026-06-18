@@ -3,6 +3,8 @@ title: "Verification as Highest Leverage"
 weight: 51
 ---
 
+<link class="apple-theme-loader" rel="stylesheet" href="/css/apple-theme.css">
+
 ## Context
 
 When AI generates code at the speed it does, the bottleneck shifts from writing code to verifying code. Tests become the foundation that makes AI-generated code trustworthy.
